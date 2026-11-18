@@ -199,6 +199,20 @@ Access the extra features menu at any time, by pressing the tab key or the "sele
 * Added support for targeting RSDKv5U rather than standalone RSDKv5
 * Added support for building almost all released versions of the game. Including: 1.00 (Console initial release), 1.03 (PC initial release) & 1.06 (Plus update)
 
+# Credits
+
+The Plus features stand on other people's work. Thank you to:
+
+* **[RSDKv5 Decompilation](https://github.com/RSDKModding/RSDKv5-Decompilation)** and **[Sonic Mania Decompilation](https://github.com/RSDKModding/Sonic-Mania-Decompilation)**, by the RSDKModding team (Rubberduckycooly, chuliRMG and contributors), which this fork is built on, with their RSDKv3 and RSDKv4 cores for the retro games.
+* **[RSDKv2 Decompilation](https://github.com/RSDKModding/RSDKv2-Decompilation)**, by Rubberduckycooly and RMGRich: Sonic Nexus's engine, hosted by this one for the Fan games (`RSDKv5/RSDK/Plus/Nexus/RSDKv2`, under [its licence](https://github.com/RSDKModding/RSDKv2-Decompilation/blob/master/LICENSE.md), kept with the code).
+* **Wii:** [Mefiresu's Wii port](https://github.com/Mefiresu/RSDKv5-Decompilation/tree/dev/wii-port) (GX graphics, AESND sound, Wii Remote, Nunchuk, Classic Controller and GameCube controller input), with camthehaxman's multiplayer and cherryduck's 240p work.
+* **Wii U:** [Clownacy's](https://github.com/Clownacy/Sonic-Mania-Decompilation-Wii-U) and [Radfordhound's](https://github.com/Radfordhound/RSDKv5-Decompilation) Wii U ports.
+* **PlayStation Vita:** [SonicMastr's Vita port](https://github.com/SonicMastr/Sonic-Mania-Vita).
+* **[SonicWebMania](https://github.com/pustal/SonicWebMania)**: the transfer page and its server, shared with the Android app.
+* Libraries: [cpp-httplib](https://github.com/yhirose/cpp-httplib) (the transfer page), [clHCA from vgmstream](https://github.com/vgmstream/vgmstream) (Sonic Origins' audio), [libvpx](https://chromium.googlesource.com/webm/libvpx) and [Theora](https://github.com/xiph/theora) (Sonic Origins' videos), [stb_vorbis](https://github.com/nothings/stb) (music, also Sonic Nexus's).
+
+Original RSDK authors: Christian "Taxman" Whitehead (RSDKv2 to v4, and Sonic Nexus) and Evening Star (RSDKv5).
+
 # How to Build
 
 This project uses [CMake](https://cmake.org/), a versatile building system that supports many different compilers and platforms. You can download CMake [here](https://cmake.org/download/). **(Make sure to enable the feature to add CMake to the system PATH during the installation if you're on Windows!)**
