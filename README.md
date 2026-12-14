@@ -38,7 +38,8 @@ This fork builds the [RSDKv5-Decompilation-Plus](https://github.com/pustal/RSDKv
 * **a transfer page on Android** (TVs, phones and tablets): upload the game's files, mods and saves from a phone or computer on the same network, with the address and PIN the app shows;
 * **update checks**: on Android, Check for updates in the Plus menu installs the latest release from GitHub; on Windows, macOS and Linux the game says when a newer release is out, and the Plus menu's Updates page opens its download page;
 * **full screen or windowed from the Plus menu** (Settings, **Display**) on Windows, macOS and Linux, next to Alt+Enter;
-* **a resizable window** on Windows, macOS and Linux (move, resize, maximise; the picture follows, and it starts at a size that fits the screen), and on Windows **PlayStation, Nintendo and other controllers** next to Xbox ones, with their own button prompts.
+* **a resizable window** on Windows, macOS and Linux (move, resize, maximise; the picture follows, and it starts at a size that fits the screen), and on Windows **PlayStation, Nintendo and other controllers** next to Xbox ones, with their own button prompts;
+* **DirectX 9, DirectX 11 or OpenGL on Windows**: the release has an executable for each (`RSDKv5U.exe`, `RSDKv5U-DX11.exe`, `RSDKv5U-OpenGL.exe`), and the Plus menu's Settings, **Renderer**, restarts the game with the one picked and keeps it for the next start (start `RSDKv5U.exe` as usual).
 
 Put the packs in a `retro` folder next to `Data.rsdk` (`sonic1-origins.rsdk`, `sonic1-classic.rsdk`, ...): see the engine's README for the names and details. No game data is included.
 
@@ -293,7 +294,7 @@ The following cmake arguments are available when compiling:
 - `RETRO_MOD_LOADER`: Enables or disables the mod loader. Takes a boolean, defaults to `on`.
 - `RETRO_MOD_LOADER_VER`: Manually sets the mod loader version. Takes an integer, defaults to the current latest version.
 - `RETRO_PLUS`: Enables the engine's Plus features (retro games, the Plus menu, Sonic Mania's audio for the retro games). Not the Sonic Mania Plus DLC (see `RETRO_DISABLE_PLUS`). Takes a boolean, defaults to `on`.
-- `RETRO_WIN_SDL2_INPUT`: Windows, DirectX 9 and 11: reads PlayStation, Nintendo and other non-XInput controllers through SDL2, when SDL2 is found (`vcpkg install sdl2`). Takes a boolean, defaults to `on`.
+- `RETRO_WIN_SDL2_INPUT`: Windows, DirectX 9, DirectX 11 and OpenGL: reads PlayStation, Nintendo and other controllers through SDL2, when SDL2 is found (`vcpkg install sdl2`). The DirectX builds keep Xbox controllers on XInput; the OpenGL build reads them all through SDL2. Takes a boolean, defaults to `on`.
 - `RETRO_SUBSYSTEM`: *Only change this if you know what you're doing.* Changes the subsystem that RSDKv5 will be built for. Defaults to the most standard subsystem for the platform.
 
 ### Sonic Mania flags
